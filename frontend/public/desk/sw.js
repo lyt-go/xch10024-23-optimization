@@ -1,10 +1,11 @@
 const prefix = `field-notebook:${self.registration.scope}:`;
-const cacheName = prefix + "0c98cae471f05f4d";
+const cacheName = prefix + "desk-recovery-v2-20261202";
 const assets = [
   "./index.html",
   "./desk.css",
   "./main.js",
   "./client.js",
+  "./notebook.js",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png",
